@@ -1,10 +1,11 @@
-const CACHE_NAME = "portfolio-victor-bernardo-v4";
+const CACHE_NAME = "portfolio-victor-bernardo-v5";
 const ASSETS = [
   "./",
   "./index.html",
   "./style.css?v=portfolio-typography-2",
-  "./script.js",
+  "./script.js?v=portfolio-motion-3",
   "./manifest.json",
+  "./assets/victor-portrait.svg",
   "./icons/icon.svg",
   "./icons/icon-192.svg",
   "./icons/icon-512.svg"
