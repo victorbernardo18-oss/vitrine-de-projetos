@@ -1,81 +1,41 @@
-# Portfolio Victor Bernardo
+# Vitrine de Projetos Front-end
 
-Portfolio profissional publicado no GitHub para reunir projetos de front-end feitos com HTML, CSS e JavaScript puro.
+Vitrine online com projetos práticos de front-end desenvolvidos com HTML, CSS e JavaScript.
 
-[![Status](https://img.shields.io/badge/status-concluido-d6a24a?style=for-the-badge)](https://github.com/victorbernardo18-oss/todo-list)
+[![Status](https://img.shields.io/badge/status-publicado-2f855a?style=for-the-badge)](https://victorbernardo18-oss.github.io/todo-list/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=222)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-pronto-0d1b2a?style=for-the-badge)](https://victorbernardo18-oss.github.io/todo-list/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-online-0d1b2a?style=for-the-badge)](https://victorbernardo18-oss.github.io/todo-list/)
 
-## Sobre o projeto
+## Acesse os portfólios
 
-Este repositorio funciona como uma vitrine profissional com acesso rapido aos projetos criados durante os estudos de front-end.
+- [Portfólio pessoal — apresentação e contato](https://victorbernardo18-oss.github.io/portfolio-pessoal/)
+- [Vitrine — projetos práticos](https://victorbernardo18-oss.github.io/todo-list/)
 
-A pagina principal apresenta Victor Bernardo, destaca habilidades praticadas e organiza os principais projetos em cards com links para abrir cada aplicacao.
+## Projetos incluídos
 
-## Link online
+- **To-Do List:** prioridades, filtros, busca, `localStorage` e suporte a PWA.
+- **Weather App:** consulta de clima, geolocalização e API Open-Meteo.
+- **Controle Financeiro:** prática de formulários, cálculos e painel.
+- **Sorteio:** prática de lógica e interação com JavaScript.
 
-[https://victorbernardo18-oss.github.io/todo-list/](https://victorbernardo18-oss.github.io/todo-list/)
+Os itens da vitrine são projetos de estudo e demonstração, não trabalhos apresentados como entregas para clientes.
 
-## Projetos incluidos
+## Tecnologias
 
-- To Do List com prioridades, filtros, busca, `localStorage` e suporte de PWA.
-- Weather App com busca de clima, geolocalizacao e consumo de API.
-- Controle Financeiro para pratica de formularios, calculos e dashboard.
-- Projeto Sorteio para pratica de logica e interacao com JavaScript.
+HTML5 · CSS3 · JavaScript · DOM · `localStorage` · Service Worker · Web App Manifest
 
-## Tecnologias utilizadas
+## Executar localmente
 
-- HTML5
-- CSS3
-- JavaScript
-- DOM
-- `localStorage`
-- `Service Worker`
-- `Web App Manifest`
-
-## Estrutura do projeto
-
-```text
-todo-list/
-|-- controle-financeiro/
-|-- icons/
-|-- projeto-sorteio/
-|-- todo-list-app/
-|-- weather-app/
-|-- index.html
-|-- manifest.json
-|-- README.md
-|-- script.js
-|-- style.css
-|-- sw.js
-```
-
-## Como executar localmente
-
-1. Clone este repositorio:
+Clone o repositório e inicie um servidor local na pasta:
 
 ```bash
 git clone https://github.com/victorbernardo18-oss/todo-list.git
-```
-
-2. Acesse a pasta do projeto:
-
-```bash
 cd todo-list
-```
-
-3. Rode um servidor local:
-
-```bash
 python -m http.server 5500
 ```
 
-4. Abra no navegador:
-
-```text
-http://localhost:5500
-```
+Abra `http://localhost:5500` no navegador.
 
 ## Autor
 
-Desenvolvido por [Victor Bernardo](https://github.com/victorbernardo18-oss).
+[João Vitor Bernardo dos Santos](https://github.com/victorbernardo18-oss) · [LinkedIn](https://www.linkedin.com/in/jooao-vitor-bernardo/)
