@@ -459,16 +459,22 @@ main,
 }
 
 .reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.motion-ready .reveal {
   opacity: 0;
-  transform: translateY(16px);
-  transition: opacity 0.45s ease, transform 0.45s ease;
+  transform: translateY(14px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  transition-delay: var(--reveal-delay, 0ms);
 }
 
 .reveal-delay {
   transition-delay: 0.08s;
 }
 
-.reveal.is-visible {
+.motion-ready .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
 }
@@ -556,9 +562,78 @@ main,
   }
 
   .reveal,
-  .reveal-delay {
+  .reveal-delay,
+  .motion-ready .reveal {
     opacity: 1;
     transform: none;
+    transition: none;
+  }
+}
+
+.about-person {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.about-person > div {
+  min-width: 0;
+}
+
+.profile-photo {
+  display: block;
+  flex: 0 0 72px;
+  width: 72px;
+  height: 72px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  object-fit: cover;
+  filter: saturate(0.82);
+  opacity: 0.9;
+  transition: filter 0.25s ease, opacity 0.25s ease;
+}
+
+.about-card:hover .profile-photo {
+  filter: saturate(1);
+  opacity: 1;
+}
+
+.about-card,
+.project-card,
+.service-card,
+.contact-card {
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .about-card:hover,
+  .project-card:hover,
+  .service-card:hover,
+  .contact-card:hover {
+    transform: translateY(-3px);
+    border-color: #c3d0d8;
+    box-shadow: 0 9px 22px rgba(25, 45, 60, 0.09);
+  }
+}
+
+@media (max-width: 480px) {
+  .about-person {
+    gap: 12px;
+  }
+
+  .profile-photo {
+    flex-basis: 60px;
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-card,
+  .project-card,
+  .service-card,
+  .contact-card,
+  .profile-photo {
     transition: none;
   }
 }
