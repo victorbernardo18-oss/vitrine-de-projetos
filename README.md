@@ -2,14 +2,14 @@
 
 Vitrine online com projetos práticos de front-end desenvolvidos com HTML, CSS e JavaScript.
 
-[![Status](https://img.shields.io/badge/status-publicado-2f855a?style=for-the-badge)](https://victorbernardo18-oss.github.io/todo-list/)
+[![Status](https://img.shields.io/badge/status-publicado-2f855a?style=for-the-badge)](https://victorbernardo18-oss.github.io/vitrine-de-projetos/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=222)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-online-0d1b2a?style=for-the-badge)](https://victorbernardo18-oss.github.io/todo-list/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-online-0d1b2a?style=for-the-badge)](https://victorbernardo18-oss.github.io/vitrine-de-projetos/)
 
 ## Acesse os portfólios
 
 - [Portfólio pessoal — apresentação e contato](https://victorbernardo18-oss.github.io/portfolio-pessoal/)
-- [Vitrine — projetos práticos](https://victorbernardo18-oss.github.io/todo-list/)
+- [Vitrine — projetos práticos](https://victorbernardo18-oss.github.io/vitrine-de-projetos/)
 
 ## Projetos incluídos
 
@@ -29,8 +29,8 @@ HTML5 · CSS3 · JavaScript · DOM · `localStorage` · Service Worker · Web Ap
 Clone o repositório e inicie um servidor local na pasta:
 
 ```bash
-git clone https://github.com/victorbernardo18-oss/todo-list.git
-cd todo-list
+git clone https://github.com/victorbernardo18-oss/vitrine-de-projetos.git
+cd vitrine-de-projetos
 python -m http.server 5500
 ```
 
